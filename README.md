@@ -2,7 +2,7 @@ README for Reproducing the Results in the Article Titled “MME-IS: Marginal mea
 
 Section 1. Table of Contents (ToC):
 
-Within the relative root folder “Code_Repro”, there are three subfolders:
+Within the relative root folder “Code_Repro”, there are three subfolders:<br>
 •	“1_sim”: To reproduce results of Tables 1, 2 and 3 in the main article and Web Tables 1 and 2 in the Supplementary Material, with a number of simulation iterations of 10^5.
 
 •	“2_sim_light”: To reproduce results of Web Tables 3, 4, 5, 6 and 7 in the Supplementary Material, with a reduced number of simulation iterations of 10^3. The objective is to provide a set of results that can be reproduced in a relatively short time (approximately 10 minutes). 
