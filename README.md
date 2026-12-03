@@ -16,15 +16,10 @@ Section 2. Folder “1_sim”:
 •	In the subfolder “results”, all intermediate results are saved as follows:
 
 o	“0_sim_all_results.csv”: all simulation results.
-
 o	“1_sim_Table_1.csv”: results of Table 1 in the main article.
-
 o	“2_sim_Table_2.csv”: results of Table 2 in the main article.
-
 o	“3_sim_Table_3.csv”: results of Table 3 in the main article.
-
 o	“4_sim_Web_Table_1.csv”: results of Web Table 1 in the supp material.
-
 o	“5_sim_Web_Table_2.csv”: results of Web Table 2 in the supp material.
 
 •	Run time and hardware: ~12 hours on a MacBook Pro with 32GB of memory and 10 cores. 
