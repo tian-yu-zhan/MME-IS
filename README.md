@@ -14,16 +14,24 @@ Section 2. Folder “1_sim”:
 •	Run the R code file “1_sim.R” to generate results of Tables 1, 2 and 3 in the main article, and Web Tables 1 and 2 in the Supplementary Material. Since the computation for 5 tables may take ~10 hours, we provide results with a reduced number of simulation iterations in the next section. 
 
 •	In the subfolder “results”, all intermediate results are saved as follows:
+
 o	“0_sim_all_results.csv”: all simulation results.
+
 o	“1_sim_Table_1.csv”: results of Table 1 in the main article.
+
 o	“2_sim_Table_2.csv”: results of Table 2 in the main article.
+
 o	“3_sim_Table_3.csv”: results of Table 3 in the main article.
+
 o	“4_sim_Web_Table_1.csv”: results of Web Table 1 in the supp material.
+
 o	“5_sim_Web_Table_2.csv”: results of Web Table 2 in the supp material.
 
 •	Run time and hardware: ~12 hours on a MacBook Pro with 32GB of memory and 10 cores. 
 
 •	Parallel computing: Set “n.cluster = 8” in the code to enable parallel computing. 
+
+Section 3. Folder "2_sim_light":
 
 •	Run the R code file “2_sim_light.R” to generate results of Web Tables 3, 4, 5, 6 and 7 in the Supplementary Material. These 5 tables used a reduced number of simulation iterations. 
 
