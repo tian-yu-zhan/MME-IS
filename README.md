@@ -25,38 +25,6 @@ o	“5_sim_Web_Table_2.csv”: results of Web Table 2 in the supp material.
 
 •	Parallel computing: Set “n.cluster = 8” in the code to enable parallel computing. 
 
-•	Version information of the software with R command “sessionInfo()”:
--> sessionInfo()
-
-R version 4.3.2 (2023-10-31)
-Platform: aarch64-apple-darwin20 (64-bit)
-Running under: macOS 26.6.2
-
-Matrix products: default
-BLAS:   /System/Library/Frameworks/Accelerate.framework/Versions/A/Frameworks/vecLib.framework/Versions/A/libBLAS.dylib
-LAPACK: /Library/Frameworks/R.framework/Versions/4.3-arm64/Resources/lib/libRlapack.dylib;  LAPACK version 3.11.0
-
-locale:
-[1] en_US.UTF-8/en_US.UTF-8/en_US.UTF-8/C/en_US.UTF-8/en_US.UTF-8
-
-time zone: America/Chicago
-tzcode source: internal
-
-attached base packages:
-[1] parallel  splines   stats     graphics  grDevices utils     datasets  methods  
-[9] base    
-
-other attached packages:
-[1] xtable_1.8-4      xgboost_1.7.6.1   glmnet_4.1-8      Matrix_1.6-1.1  
-[5] grf_2.4.0         e1071_1.7-14      doParallel_1.0.17 iterators_1.0.14
-[9] foreach_1.5.2    
-
-loaded via a namespace (and not attached):
- [1] codetools_0.2-19   shape_1.4.6        lattice_0.21-9     grid_4.3.2        
- [5] data.table_1.14.10 proxy_0.4-27       class_7.3-22       compiler_4.3.2    
- [9] tools_4.3.2        survival_3.5-7     Rcpp_1.0.12        jsonlite_1.8.8    
-Section 3. Folder “2_sim_light”:
-
 •	Run the R code file “2_sim_light.R” to generate results of Web Tables 3, 4, 5, 6 and 7 in the Supplementary Material. These 5 tables used a reduced number of simulation iterations. 
 
 •	In the subfolder “results”, all intermediate results are saved as follows:
@@ -71,8 +39,6 @@ o	“5_sim_Web_Table_7”: results of Web Table 7 in the supp material.
 
 •	Parallel computing: Set “n.cluster = 8” in the code to enable parallel computing.
 
-•	Version information of the software with R command “sessionInfo()”: Same as in Section 2 for the folder “1_sim”.
-
 Section 4. Folder “3_case_dummy”:
 
 •	Run the R code file “3_case_dummy.R” to generate results of Web Figures 1 and 2 in the Supplementary Material. These two figures are based on dummy data of the case study in Section 5 of the main article. The actual data for Section 5 of the main article need to be obtained separately with details in the “Data Availability” section of the main article.
@@ -86,43 +52,4 @@ o	“2_Web_Figure_2”: results of Web Figure 2 in the supp material.
 
 •	Parallel computing: Not used. 
 
-•	Version information of the software with R command “sessionInfo()”:
-
--> sessionInfo()
-R version 4.3.2 (2023-10-31)
-Platform: aarch64-apple-darwin20 (64-bit)
-Running under: macOS 26.6.2
-
-Matrix products: default
-BLAS:   /System/Library/Frameworks/Accelerate.framework/Versions/A/Frameworks/vecLib.framework/Versions/A/libBLAS.dylib
-LAPACK: /Library/Frameworks/R.framework/Versions/4.3-arm64/Resources/lib/libRlapack.dylib;  LAPACK version 3.11.0
-
-locale:
-[1] en_US.UTF-8/en_US.UTF-8/en_US.UTF-8/C/en_US.UTF-8/en_US.UTF-8
-
-time zone: America/Chicago
-tzcode source: internal
-
-attached base packages:
-[1] parallel  splines   stats     graphics  grDevices utils     datasets  methods  
-[9] base    
-
-other attached packages:
- [1] latex2exp_0.9.6     ggplot2_3.5.2       betareg_3.2-3       pracma_2.4.4      
- [5] numDeriv_2016.8-1.1 xtable_1.8-4        xgboost_1.7.6.1     glmnet_4.1-8      
- [9] Matrix_1.6-1.1      grf_2.4.0           e1071_1.7-14        doParallel_1.0.17  
-[13] iterators_1.0.14    foreach_1.5.2      
-
-loaded via a namespace (and not attached):
- [1] sandwich_3.1-1     generics_0.1.3     class_7.3-22       shape_1.4.6      
- [5] stringi_1.8.3      lattice_0.21-9     magrittr_2.0.3     grid_4.3.2        
- [9] RColorBrewer_1.1-3 jsonlite_1.8.8     nnet_7.3-19        Formula_1.2-5    
-[13] survival_3.5-7     scales_1.4.0       codetools_0.2-19   modeltools_0.2-24
-[17] cli_3.6.5          crayon_1.5.2       rlang_1.1.6        withr_3.0.2      
-[21] tools_4.3.2        flexmix_2.3-20     dplyr_1.1.4        vctrs_0.6.5      
-[25] R6_2.6.1           stats4_4.3.2       zoo_1.8-12         proxy_0.4-27      
-[29] lifecycle_1.0.4    stringr_1.5.1      pkgconfig_2.0.3    pillar_1.11.0    
-[33] gtable_0.3.6       data.table_1.14.10 glue_1.8.0         Rcpp_1.0.12      
-[37] tibble_3.3.0       lmtest_0.9-40      tidyselect_1.2.1   rstudioapi_0.15.0
-[41] farver_2.1.2       compiler_4.3.2  
 
