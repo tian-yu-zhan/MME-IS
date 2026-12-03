@@ -3,9 +3,10 @@ README for Reproducing the Results in the Article Titled “MME-IS: Marginal mea
 Section 1. Table of Contents (ToC):
 
 Within the relative root folder “Code_Repro”, there are three subfolders:<br>
-•	“1_sim”: To reproduce results of Tables 1, 2 and 3 in the main article and Web Tables 1 and 2 in the Supplementary Material, with a number of simulation iterations of 10^5.
 
-•	“2_sim_light”: To reproduce results of Web Tables 3, 4, 5, 6 and 7 in the Supplementary Material, with a reduced number of simulation iterations of 10^3. The objective is to provide a set of results that can be reproduced in a relatively short time (approximately 10 minutes). 
+•	“1_sim”: To reproduce results of Tables 1, 2 and 3 in the main article and Web Tables 1 and 2 in the Supplementary Material, with a number of simulation iterations of 10^5.<br>
+
+•	“2_sim_light”: To reproduce results of Web Tables 3, 4, 5, 6 and 7 in the Supplementary Material, with a reduced number of simulation iterations of 10^3. The objective is to provide a set of results that can be reproduced in a relatively short time (approximately 10 minutes). <br>
 
 •	“3_case_dummy”: To reproduce results of Web Figures 1 and 2 in the Supplementary Material based on dummy data for the case study in Section 5 of the main article. The actual data for Section 5 of the main article need to be obtained separately with details in the “Data Availability” section of the main article. 
 
@@ -13,8 +14,7 @@ Section 2. Folder “1_sim”:
 
 •	Run the R code file “1_sim.R” to generate results of Tables 1, 2 and 3 in the main article, and Web Tables 1 and 2 in the Supplementary Material. Since the computation for 5 tables may take ~10 hours, we provide results with a reduced number of simulation iterations in the next section. 
 
-•	In the subfolder “results”, all intermediate results are saved as follows:
-
+•	In the subfolder “results”, all intermediate results are saved as follows:<br>
 o	“0_sim_all_results.csv”: all simulation results.<br>
 o	“1_sim_Table_1.csv”: results of Table 1 in the main article.<br>
 o	“2_sim_Table_2.csv”: results of Table 2 in the main article.<br>
